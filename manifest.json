@@ -2,13 +2,11 @@
   "app": "Rooted Ready Coloring Book Creator",
   "version": "1.0.0",
   "python_version": "3.12",
-  "icon_url": "https://github.com/RootedReady/coloring_book_creator/raw/refs/heads/main/assets/app_icon.ico",
   "dependencies": [
     {
       "name": "reportlab",
       "version": "4.4.4",
       "required": true,
-      "arch_specific": true,
       "wheel": "reportlab-4.4.4-py3-none-any.whl",
       "url": "https://github.com/RootedReady/coloring_book_creator/raw/refs/heads/main/packages/reportlab/reportlab-4.4.4-py3-none-any.whl"
     },
@@ -41,33 +39,33 @@
       "version": "3.1.2",
       "required": true,
       "wheel": "openpyxl-3.1.2-py2.py3-none-any.whl",
-      "url": "https://github.com/RootedReady/coloring_book_creator/raw/main/packages/openpyxl/openpyxl-3.1.2-py2.py3-none-any.whl"
+      "url": "https://github.com/RootedReady/coloring_book_creator/raw/refs/heads/main/packages/openpyxl/openpyxl-3.1.2-py2.py3-none-any.whl"
     },
     {
       "name": "svglib",
       "version": "1.6.0",
-      "required": false,
+      "required": true,
       "wheel": "svglib-1.6.0-py3-none-any.whl",
       "url": "https://github.com/RootedReady/coloring_book_creator/raw/refs/heads/main/packages/svglib/svglib-1.6.0-py3-none-any.whl"
     },
     {
       "name": "cairosvg",
       "version": "2.8.2",
-      "required": false,
+      "required": true,
       "wheel": "cairosvg-2.8.2-py3-none-any.whl",
       "url": "https://github.com/RootedReady/coloring_book_creator/raw/refs/heads/main/packages/cairosvg/cairosvg-2.8.2-py3-none-any.whl"
     },
     {
       "name": "cairocffi",
       "version": "1.7.1",
-      "required": false,
+      "required": true,
       "wheel": "cairocffi-1.7.1-py3-none-any.whl",
       "url": "https://github.com/RootedReady/coloring_book_creator/raw/refs/heads/main/packages/cairocffi/cairocffi-1.7.1-py3-none-any.whl"
     },
     {
       "name": "cffi",
       "version": "2.0.0",
-      "required": false,
+      "required": true,
       "arch_specific": true,
       "wheel_x64": "cffi-2.0.0-cp312-cp312-win_amd64.whl",
       "wheel_x86": "cffi-2.0.0-cp312-cp312-win32.whl",
@@ -80,39 +78,8 @@
       "required": true,
       "arch_specific": true,
       "wheel_x64": "pandas-2.3.1-cp312-cp312-win_amd64.whl",
-      "url_x64": "https://raw.githubusercontent.com/RootedReady/coloring_book_creator/main/packages/pandas/pandas-2.3.1-cp312-cp312-win_amd64.whl"
+      "url_x64": "https://github.com/RootedReady/coloring_book_creator/raw/refs/heads/main/packages/pandas/pandas-2.3.1-cp312-cp312-win_amd64.whl",
+      "sha256": "ac942bfd0aca577bef61f2bc8da8147c4ef6879965ef883d8e8d5d2dc3e744b8"
     }
-  ],
-  "runtime_libs": {
-    "description": "GTK/Cairo native libraries for SVG support (optional)",
-    "required_for": ["svglib", "cairosvg", "cairocffi"],
-    "optional": true,
-    "x64": {
-      "base_url": "https://github.com/RootedReady/coloring_book_creator/raw/main/runtime/x64/",
-      "files": [
-        "libcairo-2.dll",
-        "libcairo-gobject-2.dll",
-        "libpng16-16.dll",
-        "libffi-7.dll",
-        "zlib1.dll",
-        "libglib-2.0-0.dll",
-        "libgobject-2.0-0.dll",
-        "libfontconfig-1.dll"
-      ]
-    },
-    "x86": {
-      "base_url": "https://github.com/RootedReady/coloring_book_creator/raw/main/runtime/x86/",
-      "files": [
-        "libcairo-2.dll",
-        "libcairo-gobject-2.dll",
-        "libpng16-16.dll",
-        "libffi-7.dll",
-        "zlib1.dll",
-        "libglib-2.0-0.dll",
-        "libgobject-2.0-0.dll",
-        "libfontconfig-1.dll"
-      ]
-    },
-    "install_location": "bin/"
-  }
+  ]
 }
