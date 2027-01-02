@@ -3,8 +3,9 @@
   "update_url": "https://rootedready.io",
   "rootedready-fonts-v1": {
     "urls": [
-      "https://github.com/RootedReady/coloring_book_creator/releases/download/rooted_ready_packs_v1/fonts_package.zip",
+      "https://pub-fd74bd0e656e4c13bb1831fbfaac5d46.r2.dev/coloring_book_creator/zips/fonts_package.zip",
       "https://archive.org/download/fonts_package/fonts_package.zip",
+      "https://github.com/RootedReady/coloring_book_creator/raw/refs/heads/main/zips/fonts_package.zip",
       "https://drive.usercontent.google.com/download?id=1B3ICZ1C4Lts1cBEMG4qR90K0zKEYIMYW&export=download&confirm=t"
     ],
     "sha256": "80ca322b23b414e553d9353ae4290de136d2a80a3da14d742076848125ee4247"

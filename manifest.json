@@ -8,26 +8,35 @@
       "version": "4.4.4",
       "required": true,
       "wheel": "reportlab-4.4.4-py3-none-any.whl",
-      "url": "https://github.com/RootedReady/coloring_book_creator/raw/refs/heads/main/packages/reportlab/reportlab-4.4.4-py3-none-any.whl",
+      "urls": [
+        "https://pub-fd74bd0e656e4c13bb1831fbfaac5d46.r2.dev/coloring_book_creator/packages/reportlab/reportlab-4.4.4-py3-none-any.whl",
+        "https://github.com/RootedReady/coloring_book_creator/raw/refs/heads/main/packages/reportlab/reportlab-4.4.4-py3-none-any.whl",
+        "https://pypi.org/simple/reportlab/"
+      ],
       "sha256": "299b3b0534e7202bb94ed2ddcd7179b818dcda7de9d8518a57c85a58a1ebaadb"
     },
     {
       "name": "pillow",
       "version": "12.0.0",
       "required": true,
-      "arch_specific": true,
-      "wheel_x64": "pillow-12.0.0-cp312-cp312-win_amd64.whl",
-      "wheel_x86": "pillow-12.0.0-cp312-cp312-win32.whl",
-      "url_x64": "https://github.com/RootedReady/coloring_book_creator/raw/refs/heads/main/packages/pillow/pillow-12.0.0-cp312-cp312-win_amd64.whl",
-      "url_x86": "https://github.com/RootedReady/coloring_book_creator/raw/refs/heads/main/packages/pillow/pillow-12.0.0-cp312-cp312-win32.whl",
-      "sha256_x64": "9fe611163f6303d1619bbcb653540a4d60f9e55e622d60a3108be0d5b441017a"
+      "wheel": "pillow-12.0.0-cp312-cp312-win_amd64.whl",
+      "urls": [
+        "https://pub-fd74bd0e656e4c13bb1831fbfaac5d46.r2.dev/coloring_book_creator/packages/pillow/pillow-12.0.0-cp312-cp312-win_amd64.whl",
+        "https://github.com/RootedReady/coloring_book_creator/raw/refs/heads/main/packages/pillow/pillow-12.0.0-cp312-cp312-win_amd64.whl",
+        "https://pypi.org/simple/pillow/"
+      ],
+      "sha256": "9fe611163f6303d1619bbcb653540a4d60f9e55e622d60a3108be0d5b441017a"
     },
     {
       "name": "customtkinter",
       "version": "5.2.2",
       "required": true,
       "wheel": "customtkinter-5.2.2-py3-none-any.whl",
-      "url": "https://github.com/RootedReady/coloring_book_creator/raw/refs/heads/main/packages/customtkinter/customtkinter-5.2.2-py3-none-any.whl",
+      "urls": [
+        "https://pub-fd74bd0e656e4c13bb1831fbfaac5d46.r2.dev/coloring_book_creator/packages/customtkinter/customtkinter-5.2.2-py3-none-any.whl",
+        "https://github.com/RootedReady/coloring_book_creator/raw/refs/heads/main/packages/customtkinter/customtkinter-5.2.2-py3-none-any.whl",
+        "https://pypi.org/simple/customtkinter/"
+      ],
       "sha256": "14ad3e7cd3cb3b9eb642b9d4e8711ae80d3f79fb82545ad11258eeffb2e6b37c"
     },
     {
@@ -35,7 +44,11 @@
       "version": "2.0.0",
       "required": true,
       "wheel": "et_xmlfile-2.0.0-py3-none-any.whl",
-      "url": "https://github.com/RootedReady/coloring_book_creator/raw/refs/heads/main/packages/et_xmlfile/et_xmlfile-2.0.0-py3-none-any.whl",
+      "urls": [
+        "https://pub-fd74bd0e656e4c13bb1831fbfaac5d46.r2.dev/coloring_book_creator/packages/et_xmlfile/et_xmlfile-2.0.0-py3-none-any.whl",
+        "https://github.com/RootedReady/coloring_book_creator/raw/refs/heads/main/packages/et_xmlfile/et_xmlfile-2.0.0-py3-none-any.whl",
+        "https://pypi.org/simple/et-xmlfile/"
+      ],
       "sha256": "31f4eb8ec95b21fe54d98b15dcd62c4e05545d1c84b70699de3c1a609556fa19"
     },
     {
@@ -43,7 +56,11 @@
       "version": "3.1.2",
       "required": true,
       "wheel": "openpyxl-3.1.2-py2.py3-none-any.whl",
-      "url": "https://github.com/RootedReady/coloring_book_creator/raw/refs/heads/main/packages/openpyxl/openpyxl-3.1.2-py2.py3-none-any.whl",
+      "urls": [
+        "https://pub-fd74bd0e656e4c13bb1831fbfaac5d46.r2.dev/coloring_book_creator/packages/openpyxl/openpyxl-3.1.2-py2.py3-none-any.whl",
+        "https://github.com/RootedReady/coloring_book_creator/raw/refs/heads/main/packages/openpyxl/openpyxl-3.1.2-py2.py3-none-any.whl",
+        "https://pypi.org/simple/openpyxl/"
+      ],
       "sha256": "f91456ead12ab3c6c2e9491cf33ba6d08357d802192379bb482f1033ade496f5"
     },
     {
@@ -51,7 +68,11 @@
       "version": "1.6.0",
       "required": true,
       "wheel": "svglib-1.6.0-py3-none-any.whl",
-      "url": "https://github.com/RootedReady/coloring_book_creator/raw/refs/heads/main/packages/svglib/svglib-1.6.0-py3-none-any.whl",
+      "urls": [
+        "https://pub-fd74bd0e656e4c13bb1831fbfaac5d46.r2.dev/coloring_book_creator/packages/svglib/svglib-1.6.0-py3-none-any.whl",
+        "https://github.com/RootedReady/coloring_book_creator/raw/refs/heads/main/packages/svglib/svglib-1.6.0-py3-none-any.whl",
+        "https://pypi.org/simple/svglib/"
+      ],
       "sha256": "9aea8e2e81cbbf9c844460e4c7dc90e0a06aea7983bc201975ccd279d7b2d194"
     },
     {
@@ -59,7 +80,11 @@
       "version": "2.8.2",
       "required": true,
       "wheel": "cairosvg-2.8.2-py3-none-any.whl",
-      "url": "https://github.com/RootedReady/coloring_book_creator/raw/refs/heads/main/packages/cairosvg/cairosvg-2.8.2-py3-none-any.whl",
+      "urls": [
+        "https://pub-fd74bd0e656e4c13bb1831fbfaac5d46.r2.dev/coloring_book_creator/packages/cairosvg/cairosvg-2.8.2-py3-none-any.whl",
+        "https://github.com/RootedReady/coloring_book_creator/raw/refs/heads/main/packages/cairosvg/cairosvg-2.8.2-py3-none-any.whl",
+        "https://pypi.org/simple/cairosvg/"
+      ],
       "sha256": "eab46dad4674f33267a671dce39b64be245911c901c70d65d2b7b0821e852bf5"
     },
     {
@@ -67,44 +92,59 @@
       "version": "1.7.1",
       "required": true,
       "wheel": "cairocffi-1.7.1-py3-none-any.whl",
-      "url": "https://github.com/RootedReady/coloring_book_creator/raw/refs/heads/main/packages/cairocffi/cairocffi-1.7.1-py3-none-any.whl",
+      "urls": [
+        "https://pub-fd74bd0e656e4c13bb1831fbfaac5d46.r2.dev/coloring_book_creator/packages/cairocffi/cairocffi-1.7.1-py3-none-any.whl",
+        "https://github.com/RootedReady/coloring_book_creator/raw/refs/heads/main/packages/cairocffi/cairocffi-1.7.1-py3-none-any.whl",
+        "https://pypi.org/simple/cairocffi/"
+      ],
       "sha256": "9803a0e11f6c962f3b0ae2ec8ba6ae45e957a146a004697a1ac1bbf16b073b3f"
     },
     {
       "name": "cffi",
       "version": "2.0.0",
       "required": true,
-      "arch_specific": true,
-      "wheel_x64": "cffi-2.0.0-cp312-cp312-win_amd64.whl",
-      "wheel_x86": "cffi-2.0.0-cp312-cp312-win32.whl",
-      "url_x64": "https://github.com/RootedReady/coloring_book_creator/raw/refs/heads/main/packages/cairocffi/cffi-2.0.0-cp312-cp312-win_amd64.whl",
-      "url_x86": "https://github.com/RootedReady/coloring_book_creator/raw/refs/heads/main/packages/cairocffi/cffi-2.0.0-cp312-cp312-win32.whl",
-      "sha256_x64": "da68248800ad6320861f129cd9c1bf96ca849a2771a59e0344e88681905916f5"
+      "wheel": "cffi-2.0.0-cp312-cp312-win_amd64.whl",
+      "urls": [
+        "https://pub-fd74bd0e656e4c13bb1831fbfaac5d46.r2.dev/coloring_book_creator/packages/cairocffi/cffi-2.0.0-cp312-cp312-win_amd64.whl",
+        "https://github.com/RootedReady/coloring_book_creator/raw/refs/heads/main/packages/cairocffi/cffi-2.0.0-cp312-cp312-win_amd64.whl",
+        "https://pypi.org/simple/cffi/"
+      ],
+      "sha256": "da68248800ad6320861f129cd9c1bf96ca849a2771a59e0344e88681905916f5"
     },
     {
       "name": "pandas",
       "version": "2.3.1",
       "required": true,
-      "arch_specific": true,
-      "wheel_x64": "pandas-2.3.1-cp312-cp312-win_amd64.whl",
-      "url_x64": "https://github.com/RootedReady/coloring_book_creator/raw/refs/heads/main/packages/pandas/pandas-2.3.1-cp312-cp312-win_amd64.whl",
-      "sha256_x64": "ac942bfd0aca577bef61f2bc8da8147c4ef6879965ef883d8e8d5d2dc3e744b8"
+      "wheel": "pandas-2.3.1-cp312-cp312-win_amd64.whl",
+      "urls": [
+        "https://pub-fd74bd0e656e4c13bb1831fbfaac5d46.r2.dev/coloring_book_creator/packages/pandas/pandas-2.3.1-cp312-cp312-win_amd64.whl",
+        "https://github.com/RootedReady/coloring_book_creator/raw/refs/heads/main/packages/pandas/pandas-2.3.1-cp312-cp312-win_amd64.whl",
+        "https://pypi.org/simple/pandas/"
+      ],
+      "sha256": "ac942bfd0aca577bef61f2bc8da8147c4ef6879965ef883d8e8d5d2dc3e744b8"
     },
     {
       "name": "charset_normalizer",
       "version": "3.4.3",
       "required": true,
-      "arch_specific": true,
-      "wheel_x64": "charset_normalizer-3.4.3-cp312-cp312-win_amd64.whl",
-      "url_x64": "https://github.com/RootedReady/coloring_book_creator/raw/refs/heads/main/packages/charset-normalizer/charset_normalizer-3.4.3-cp312-cp312-win_amd64.whl",
-      "sha256_x64": "86df271bf921c2ee3818f0522e9a5b8092ca2ad8b065ece5d7d9d0e9f4849bcc"
+      "wheel": "charset_normalizer-3.4.3-cp312-cp312-win_amd64.whl",
+      "urls": [
+        "https://pub-fd74bd0e656e4c13bb1831fbfaac5d46.r2.dev/coloring_book_creator/packages/charset-normalizer/charset_normalizer-3.4.3-cp312-cp312-win_amd64.whl",
+        "https://github.com/RootedReady/coloring_book_creator/raw/refs/heads/main/packages/charset-normalizer/charset_normalizer-3.4.3-cp312-cp312-win_amd64.whl",
+        "https://pypi.org/simple/charset-normalizer/"
+      ],
+      "sha256": "86df271bf921c2ee3818f0522e9a5b8092ca2ad8b065ece5d7d9d0e9f4849bcc"
     },
     {
       "name": "cssselect2",
       "version": "0.8.0",
       "required": true,
       "wheel": "cssselect2-0.8.0-py3-none-any.whl",
-      "url": "https://github.com/RootedReady/coloring_book_creator/raw/refs/heads/main/packages/cssselect2/cssselect2-0.8.0-py3-none-any.whl",
+      "urls": [
+        "https://pub-fd74bd0e656e4c13bb1831fbfaac5d46.r2.dev/coloring_book_creator/packages/cssselect2/cssselect2-0.8.0-py3-none-any.whl",
+        "https://github.com/RootedReady/coloring_book_creator/raw/refs/heads/main/packages/cssselect2/cssselect2-0.8.0-py3-none-any.whl",
+        "https://pypi.org/simple/cssselect2/"
+      ],
       "sha256": "46fc70ebc41ced7a32cd42d58b1884d72ade23d21e5a4eaaf022401c13f0e76e"
     },
     {
@@ -112,7 +152,11 @@
       "version": "0.8.0",
       "required": true,
       "wheel": "darkdetect-0.8.0-py3-none-any.whl",
-      "url": "https://github.com/RootedReady/coloring_book_creator/raw/refs/heads/main/packages/darkdetect/darkdetect-0.8.0-py3-none-any.whl",
+      "urls": [
+        "https://pub-fd74bd0e656e4c13bb1831fbfaac5d46.r2.dev/coloring_book_creator/packages/darkdetect/darkdetect-0.8.0-py3-none-any.whl",
+        "https://github.com/RootedReady/coloring_book_creator/raw/refs/heads/main/packages/darkdetect/darkdetect-0.8.0-py3-none-any.whl",
+        "https://pypi.org/simple/darkdetect/"
+      ],
       "sha256": "a7509ccf517eaad92b31c214f593dbcf138ea8a43b2935406bbd565e15527a85"
     },
     {
@@ -120,59 +164,83 @@
       "version": "0.7.1",
       "required": true,
       "wheel": "defusedxml-0.7.1-py2.py3-none-any.whl",
-      "url": "https://github.com/RootedReady/coloring_book_creator/raw/refs/heads/main/packages/defusedxml/defusedxml-0.7.1-py2.py3-none-any.whl",
+      "urls": [
+        "https://pub-fd74bd0e656e4c13bb1831fbfaac5d46.r2.dev/coloring_book_creator/packages/defusedxml/defusedxml-0.7.1-py2.py3-none-any.whl",
+        "https://github.com/RootedReady/coloring_book_creator/raw/refs/heads/main/packages/defusedxml/defusedxml-0.7.1-py2.py3-none-any.whl",
+        "https://pypi.org/simple/defusedxml/"
+      ],
       "sha256": "a352e7e428770286cc899e2542b6cdaedb2b4953ff269a210103ec58f6198a61"
     },
     {
       "name": "freetype_py",
       "version": "2.5.1",
       "required": true,
-      "arch_specific": true,
-      "wheel_x64": "freetype_py-2.5.1-py3-none-win_amd64.whl",
-      "url_x64": "https://github.com/RootedReady/coloring_book_creator/raw/refs/heads/main/packages/freetype-py/freetype_py-2.5.1-py3-none-win_amd64.whl",
-      "sha256_x64": "0b7f8e0342779f65ca13ef8bc103938366fecade23e6bb37cb671c2b8ad7f124"
+      "wheel": "freetype_py-2.5.1-py3-none-win_amd64.whl",
+      "urls": [
+        "https://pub-fd74bd0e656e4c13bb1831fbfaac5d46.r2.dev/coloring_book_creator/packages/freetype-py/freetype_py-2.5.1-py3-none-win_amd64.whl",
+        "https://github.com/RootedReady/coloring_book_creator/raw/refs/heads/main/packages/freetype-py/freetype_py-2.5.1-py3-none-win_amd64.whl",
+        "https://pypi.org/simple/freetype-py/"
+      ],
+      "sha256": "0b7f8e0342779f65ca13ef8bc103938366fecade23e6bb37cb671c2b8ad7f124"
     },
     {
       "name": "lxml",
       "version": "6.0.2",
       "required": true,
-      "arch_specific": true,
-      "wheel_x64": "lxml-6.0.2-cp312-cp312-win_amd64.whl",
-      "url_x64": "https://github.com/RootedReady/coloring_book_creator/raw/refs/heads/main/packages/lxml/lxml-6.0.2-cp312-cp312-win_amd64.whl",
-      "sha256_x64": "72c87e5ee4e58a8354fb9c7c84cbf95a1c8236c127a5d1b7683f04bed8361e1f"
+      "wheel": "lxml-6.0.2-cp312-cp312-win_amd64.whl",
+      "urls": [
+        "https://pub-fd74bd0e656e4c13bb1831fbfaac5d46.r2.dev/coloring_book_creator/packages/lxml/lxml-6.0.2-cp312-cp312-win_amd64.whl",
+        "https://github.com/RootedReady/coloring_book_creator/raw/refs/heads/main/packages/lxml/lxml-6.0.2-cp312-cp312-win_amd64.whl",
+        "https://pypi.org/simple/lxml/"
+      ],
+      "sha256": "72c87e5ee4e58a8354fb9c7c84cbf95a1c8236c127a5d1b7683f04bed8361e1f"
     },
     {
       "name": "numpy",
       "version": "2.6.0",
       "required": true,
-      "arch_specific": true,
-      "wheel_x64": "numpy-2.6.0-cp312-cp312-win_amd64.whl",
-      "url_x64": "https://github.com/RootedReady/coloring_book_creator/raw/refs/heads/main/packages/numpy/numpy-2.6.0-cp312-cp312-win_amd64.whl",
-      "sha256_x64": "ab5d5c7f89194f1d0dc7c3595ec2394e47e3ff2633d954393bf2a2de84e209e4"
+      "wheel": "numpy-2.6.0-cp312-cp312-win_amd64.whl",
+      "urls": [
+        "https://pub-fd74bd0e656e4c13bb1831fbfaac5d46.r2.dev/coloring_book_creator/packages/numpy/numpy-2.6.0-cp312-cp312-win_amd64.whl",
+        "https://github.com/RootedReady/coloring_book_creator/raw/refs/heads/main/packages/numpy/numpy-2.6.0-cp312-cp312-win_amd64.whl",
+        "https://pypi.org/simple/numpy/"
+      ],
+      "sha256": "ab5d5c7f89194f1d0dc7c3595ec2394e47e3ff2633d954393bf2a2de84e209e4"
     },
     {
       "name": "packaging",
       "version": "25.0",
       "required": true,
       "wheel": "packaging-25.0-py3-none-any.whl",
-      "url": "https://github.com/RootedReady/coloring_book_creator/raw/refs/heads/main/packages/packaging/packaging-25.0-py3-none-any.whl",
+      "urls": [
+        "https://pub-fd74bd0e656e4c13bb1831fbfaac5d46.r2.dev/coloring_book_creator/packages/packaging/packaging-25.0-py3-none-any.whl",
+        "https://github.com/RootedReady/coloring_book_creator/raw/refs/heads/main/packages/packaging/packaging-25.0-py3-none-any.whl",
+        "https://pypi.org/simple/packaging/"
+      ],
       "sha256": "29572ef2b1f17581046b3a2227d5c611fb25ec70ca1ba8554b24b0e69331a484"
     },
     {
       "name": "pycairo",
       "version": "1.28.0",
       "required": true,
-      "arch_specific": true,
-      "wheel_x64": "pycairo-1.28.0-cp312-cp312-win_amd64.whl",
-      "url_x64": "https://github.com/RootedReady/coloring_book_creator/raw/refs/heads/main/packages/pycairo/pycairo-1.28.0-cp312-cp312-win_amd64.whl",
-      "sha256_x64": "d50d190f5033992b55050b9f337ee42a45c3568445d5e5d7987bab96c278d8a6"
+      "wheel": "pycairo-1.28.0-cp312-cp312-win_amd64.whl",
+      "urls": [
+        "https://pub-fd74bd0e656e4c13bb1831fbfaac5d46.r2.dev/coloring_book_creator/packages/pycairo/pycairo-1.28.0-cp312-cp312-win_amd64.whl",
+        "https://github.com/RootedReady/coloring_book_creator/raw/refs/heads/main/packages/pycairo/pycairo-1.28.0-cp312-cp312-win_amd64.whl",
+        "https://pypi.org/simple/pycairo/"
+      ],
+      "sha256": "d50d190f5033992b55050b9f337ee42a45c3568445d5e5d7987bab96c278d8a6"
     },
     {
       "name": "pycparser",
       "version": "2.23",
       "required": true,
       "wheel": "pycparser-2.23-py3-none-any.whl",
-      "url": "https://github.com/RootedReady/coloring_book_creator/raw/refs/heads/main/packages/pycparser/pycparser-2.23-py3-none-any.whl",
+      "urls": [
+        "https://pub-fd74bd0e656e4c13bb1831fbfaac5d46.r2.dev/coloring_book_creator/packages/pycparser/pycparser-2.23-py3-none-any.whl",
+        "https://github.com/RootedReady/coloring_book_creator/raw/refs/heads/main/packages/pycparser/pycparser-2.23-py3-none-any.whl",
+        "https://pypi.org/simple/pycparser/"
+      ],
       "sha256": "e5c6e8d3fbad53479cab09ac03729e0a9faf2bee3db8208a550daf5af81a5934"
     },
     {
@@ -180,7 +248,11 @@
       "version": "4.0.0",
       "required": true,
       "wheel": "python_dateutil-4.0.0-py3-none-any.whl",
-      "url": "https://github.com/RootedReady/coloring_book_creator/raw/refs/heads/main/packages/python-dateutil/python_dateutil-4.0.0-py3-none-any.whl",
+      "urls": [
+        "https://pub-fd74bd0e656e4c13bb1831fbfaac5d46.r2.dev/coloring_book_creator/packages/python-dateutil/python_dateutil-4.0.0-py3-none-any.whl",
+        "https://github.com/RootedReady/coloring_book_creator/raw/refs/heads/main/packages/python-dateutil/python_dateutil-4.0.0-py3-none-any.whl",
+        "https://pypi.org/simple/python-dateutil/"
+      ],
       "sha256": "a5e246f79eb80475e691bf93862cead98decd8a498cf53ba0516fcdc0f50dc1c"
     },
     {
@@ -188,7 +260,11 @@
       "version": "2026.6",
       "required": true,
       "wheel": "pytz-2026.6-py2.py3-none-any.whl",
-      "url": "https://github.com/RootedReady/coloring_book_creator/raw/refs/heads/main/packages/pytz/pytz-2026.6-py2.py3-none-any.whl",
+      "urls": [
+        "https://pub-fd74bd0e656e4c13bb1831fbfaac5d46.r2.dev/coloring_book_creator/packages/pytz/pytz-2026.6-py2.py3-none-any.whl",
+        "https://github.com/RootedReady/coloring_book_creator/raw/refs/heads/main/packages/pytz/pytz-2026.6-py2.py3-none-any.whl",
+        "https://pypi.org/simple/pytz/"
+      ],
       "sha256": "7fed3fee8fd6bd4a2b7b75a8d56021d0624127bf69bd5691f115db929ac570b3"
     },
     {
@@ -196,7 +272,11 @@
       "version": "0.4.0",
       "required": true,
       "wheel": "rlpycairo-0.4.0-py3-none-any.whl",
-      "url": "https://github.com/RootedReady/coloring_book_creator/raw/refs/heads/main/packages/rlpycairo/rlpycairo-0.4.0-py3-none-any.whl",
+      "urls": [
+        "https://pub-fd74bd0e656e4c13bb1831fbfaac5d46.r2.dev/coloring_book_creator/packages/rlpycairo/rlpycairo-0.4.0-py3-none-any.whl",
+        "https://github.com/RootedReady/coloring_book_creator/raw/refs/heads/main/packages/rlpycairo/rlpycairo-0.4.0-py3-none-any.whl",
+        "https://pypi.org/simple/rlpycairo/"
+      ],
       "sha256": "3ce83825d5761c03bc3571c7db12a336ad51417e63189e3512d11b8922576aa9"
     },
     {
@@ -204,7 +284,11 @@
       "version": "1.17.0",
       "required": true,
       "wheel": "six-1.17.0-py2.py3-none-any.whl",
-      "url": "https://github.com/RootedReady/coloring_book_creator/raw/refs/heads/main/packages/six/six-1.17.0-py2.py3-none-any.whl",
+      "urls": [
+        "https://pub-fd74bd0e656e4c13bb1831fbfaac5d46.r2.dev/coloring_book_creator/packages/six/six-1.17.0-py2.py3-none-any.whl",
+        "https://github.com/RootedReady/coloring_book_creator/raw/refs/heads/main/packages/six/six-1.17.0-py2.py3-none-any.whl",
+        "https://pypi.org/simple/six/"
+      ],
       "sha256": "4721f391ed90541fddacab5acf947aa0d3dc7d27b2e1e8eda2be8970586c3274"
     },
     {
@@ -212,7 +296,11 @@
       "version": "1.4.0",
       "required": true,
       "wheel": "tinycss2-1.4.0-py3-none-any.whl",
-      "url": "https://github.com/RootedReady/coloring_book_creator/raw/refs/heads/main/packages/tinycss2/tinycss2-1.4.0-py3-none-any.whl",
+      "urls": [
+        "https://pub-fd74bd0e656e4c13bb1831fbfaac5d46.r2.dev/coloring_book_creator/packages/tinycss2/tinycss2-1.4.0-py3-none-any.whl",
+        "https://github.com/RootedReady/coloring_book_creator/raw/refs/heads/main/packages/tinycss2/tinycss2-1.4.0-py3-none-any.whl",
+        "https://pypi.org/simple/tinycss2/"
+      ],
       "sha256": "3a49cf47b7675da0b15d0c6e1df8df4ebd96e9394bb905a5775adb0d884c5289"
     },
     {
@@ -220,7 +308,11 @@
       "version": "2026.6",
       "required": true,
       "wheel": "tzdata-2026.6-py2.py3-none-any.whl",
-      "url": "https://github.com/RootedReady/coloring_book_creator/raw/refs/heads/main/packages/tzdata/tzdata-2026.6-py2.py3-none-any.whl",
+      "urls": [
+        "https://pub-fd74bd0e656e4c13bb1831fbfaac5d46.r2.dev/coloring_book_creator/packages/tzdata/tzdata-2026.6-py2.py3-none-any.whl",
+        "https://github.com/RootedReady/coloring_book_creator/raw/refs/heads/main/packages/tzdata/tzdata-2026.6-py2.py3-none-any.whl",
+        "https://pypi.org/simple/tzdata/"
+      ],
       "sha256": "0a10eec6e13ef16b627fabed9a5f2ba61a62b1c67f327305f4e7e412a70b4aec"
     },
     {
@@ -228,9 +320,12 @@
       "version": "0.5.1",
       "required": true,
       "wheel": "webencodings-0.5.1-py2.py3-none-any.whl",
-      "url": "https://github.com/RootedReady/coloring_book_creator/raw/refs/heads/main/packages/webencodings/webencodings-0.5.1-py2.py3-none-any.whl",
+      "urls": [
+        "https://pub-fd74bd0e656e4c13bb1831fbfaac5d46.r2.dev/coloring_book_creator/packages/webencodings/webencodings-0.5.1-py2.py3-none-any.whl",
+        "https://github.com/RootedReady/coloring_book_creator/raw/refs/heads/main/packages/webencodings/webencodings-0.5.1-py2.py3-none-any.whl",
+        "https://pypi.org/simple/webencodings/"
+      ],
       "sha256": "a0af1213f3c2226497a97e2b3aa01a7e4bee4f403f95be16fc9acd2947514a78"
     }
   ]
 }
-
